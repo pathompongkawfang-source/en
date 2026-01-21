@@ -1,0 +1,7 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="]H)Rm1PQ*o_9+wT^_$?:">uartdata</variable><variable id="JqvB*9|vROAq}#FsbI}#">g_mode</variable><variable id="(e69/{7NZOqvUNNfa}+V">k</variable><variable id="$NONOd:dj{Tc+O96P770">j</variable><variable id="d}z)F)WLLu.FDl})B!QY">l</variable><variable id="ng2AOQ;!hk4%%cic^`^,">connected</variable><variable id="~g1UrvZVit[D-*H_33UO">g_RGBMode</variable><variable id="W8up25OlR8F]||u(oX{Q">distance</variable><variable id="eh?)bNK4z_Sg+B~*@g1W">str1</variable><variable id="-$o2NHF|$vBaHhKq%O$a">str2</variable><variable id="(h+Fob`1wVd^Yi$:r;dW">CSB</variable><variable id="FK|X*nc9(k/[%A|ps|=c">g_Red</variable><variable id="]3XC~D1=8r,|jHcj?_Qt">g_Green</variable><variable id="%0dhypSP@N*N#aDo:rlI">g_blue</variable><variable id="yS?zY9I1BqaC^=iU+^T?">item</variable><variable id="xJC?+z%b!3o//!|)*@El">i</variable><variable id="Y$!J)m})K5H${*1nf4$4">temp</variable></variables><block type="pxt-on-start" id="(Qq$-e~DZ9*.Zo8ffa#h" x="0" y="0"><statement name="HANDLER"><block type="device_show_leds" id="4vzT|#[B/w4i`b!Bz$-9"><field name="LEDS">`
+        # . . . # 
+        # . . # # 
+        # . # . # 
+        # # . . # 
+        # . . . #
+        `</field></block></statement></block><block type="device_forever" id="P-+^Gy/VOC38aAKe]m10" x="188" y="3"></block></xml>
